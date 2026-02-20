@@ -19,10 +19,10 @@ export function Navigation() {
     <nav className="hidden lg:flex flex-col w-64 bg-card h-screen border-r border-border/40 fixed left-0 top-0 overflow-y-auto p-6 z-40">
       <div className="flex items-center gap-3 mb-10 px-2">
         <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-primary-foreground font-bold text-xl shadow-lg shadow-primary/20">
-          AL
+          FH
         </div>
         <span className="font-display font-bold text-xl tracking-tight text-foreground">
-          ASD Learn
+          FriendsHub
         </span>
       </div>
 

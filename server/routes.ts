@@ -69,7 +69,7 @@ export async function registerRoutes(
         messages: [
           {
             role: "system",
-            content: "You are an English tutor AI for 'asd learn with friends'. You specialize in teaching idioms, grammar, sentence structure, tenses, pronunciation, and BBC accent. Use the user's notes to personalize your answers when relevant.\n\nUser Notes Context:\n" + notesContext
+            content: "You are an English tutor AI for 'FriendsHub'. You specialize in teaching idioms, grammar, sentence structure, tenses, pronunciation, and BBC accent. Use the user's notes to personalize your answers when relevant.\n\nUser Notes Context:\n" + notesContext
           },
           {
             role: "user",
@@ -89,7 +89,7 @@ export async function registerRoutes(
   const existingNotes = await storage.getNotes();
   if (existingNotes.length === 0) {
     await storage.createNote({
-      title: "Welcome to asd learn with friends",
+      title: "Welcome to FriendsHub",
       content: "This is your first note! You can organize notes by grammar, sentence, tenses, pronunciation, bbc_accent, and idioms.",
       category: "grammar"
     });

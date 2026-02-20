@@ -36,7 +36,7 @@ export default function Dashboard() {
             animate={{ opacity: 1, y: 0 }}
             className="text-4xl md:text-5xl font-display font-bold text-foreground mb-3"
           >
-            Welcome back, Learner! 👋
+            FriendsHub 👋
           </motion.h1>
           <p className="text-muted-foreground text-lg">
             You've collected <span className="text-primary font-bold">{notes?.length || 0}</span> notes so far. Keep it up!
