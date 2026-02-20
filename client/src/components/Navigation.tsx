@@ -16,7 +16,7 @@ export function Navigation() {
   const [location] = useLocation();
 
   return (
-    <nav className="hidden lg:flex flex-col w-64 bg-card h-screen border-r border-border/40 fixed left-0 top-0 overflow-y-auto p-6 z-40">
+    <nav className="hidden lg:flex flex-col w-64 bg-background h-screen border-r border-border/40 fixed left-0 top-0 overflow-y-auto p-6 z-40">
       <div className="flex items-center gap-3 mb-10 px-2">
         <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center text-primary-foreground font-bold text-xl shadow-lg shadow-primary/20">
           FH
@@ -34,12 +34,12 @@ export function Navigation() {
             <Link key={item.href} href={item.href} className={cn(
               "flex items-center gap-3 px-3 py-2.5 rounded-xl font-medium transition-all duration-200 group",
               isActive 
-                ? "bg-primary text-primary-foreground shadow-md shadow-primary/25" 
-                : "text-muted-foreground hover:bg-muted hover:text-foreground"
+                ? "bg-secondary text-primary shadow-md shadow-primary/5" 
+                : "text-muted-foreground hover:bg-secondary/50 hover:text-foreground"
             )}>
               <item.icon className={cn(
                 "w-5 h-5 transition-colors",
-                isActive ? "text-primary-foreground" : "text-muted-foreground group-hover:text-primary"
+                isActive ? "text-primary" : "text-muted-foreground group-hover:text-primary"
               )} />
               {item.label}
             </Link>
@@ -48,11 +48,11 @@ export function Navigation() {
       </div>
 
       <div className="mt-auto pt-6 border-t border-border/40">
-        <div className="bg-gradient-to-br from-secondary to-orange-100 rounded-2xl p-4 text-secondary-foreground">
+        <div className="bg-secondary/50 rounded-2xl p-4 text-secondary-foreground border border-border/50">
           <h4 className="font-bold text-sm mb-1">Study Streak 🔥</h4>
-          <p className="text-xs opacity-80 mb-3">Keep learning every day to build your streak!</p>
-          <div className="h-1.5 bg-secondary-foreground/10 rounded-full overflow-hidden">
-            <div className="h-full w-3/4 bg-secondary-foreground/60 rounded-full" />
+          <p className="text-xs opacity-80 mb-3 text-muted-foreground">Keep learning every day to build your streak!</p>
+          <div className="h-1.5 bg-muted rounded-full overflow-hidden">
+            <div className="h-full w-3/4 bg-primary rounded-full" />
           </div>
         </div>
       </div>

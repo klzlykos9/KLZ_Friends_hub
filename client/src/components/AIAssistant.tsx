@@ -99,7 +99,7 @@ export function AIAssistant() {
                       "max-w-[80%] px-4 py-2.5 rounded-2xl text-sm leading-relaxed",
                       msg.role === "user"
                         ? "bg-primary text-primary-foreground rounded-br-none"
-                        : "bg-white border border-border shadow-sm text-foreground rounded-bl-none"
+                        : "bg-secondary border border-border shadow-sm text-foreground rounded-bl-none"
                     )}
                   >
                     {msg.content}
